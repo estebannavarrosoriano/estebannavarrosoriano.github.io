@@ -8,6 +8,9 @@
 <meta name="author" content="Esteban Navarro Soriano">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://estebannavarrosoriano.github.io/">
+<link rel="alternate" hreflang="es" href="https://estebannavarrosoriano.github.io/">
+<link rel="alternate" hreflang="en" href="https://estebannavarrosoriano.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://estebannavarrosoriano.github.io/">
 <meta name="theme-color" content="#0e0e10">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Esteban Navarro Soriano">
@@ -98,10 +101,17 @@ ul.premios-list li:before{content:"";position:absolute;left:.2rem;top:1.2em;widt
 ul.premios-list strong{font-weight:700}
 @media (max-width:560px){nav.top .wrap{gap:.5rem;letter-spacing:.03em;font-size:.72rem;padding-left:.5rem;padding-right:.5rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* Selector de idioma / Language switch */
+.langsw{background:#09090b;border-bottom:1px solid var(--line)}
+.langsw .wrap{display:flex;justify-content:flex-end;align-items:center;gap:.3rem;font:600 .76rem/2.4rem system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.16em}
+.langsw a{color:var(--mute);text-decoration:none;padding:0 .4rem}.langsw a:hover{color:var(--gold)}
+.langsw a[aria-current]{color:var(--gold);border-bottom:2px solid var(--gold);line-height:2.1rem}
+.langsw span{color:#55525a}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
+<nav class="langsw" aria-label="Idioma"><div class="wrap"><a href="./" hreflang="es" lang="es" aria-current="true" title="Español">ES</a><span aria-hidden="true">|</span><a href="en/" hreflang="en" lang="en" title="Read this site in English">EN</a></div></nav>
 <header class="hero">
  <div class="wrap">
   <div>
